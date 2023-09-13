@@ -21,6 +21,12 @@
 
 ![image](https://github.com/Petchpsk/lifelog/assets/123044662/fc8f55f0-4063-4d5f-b017-d310833b6ccf)
 
+## Task 5.1 ศึกษา UV Sensor Module
+ผลคือ UV Sensor Module มีขนาดเล็กเท่ากับ Temp & Huminity sensor และ pin ที่ต้องต่อมีเพียงพอจึงเหมาะสมกับดารนำมาใช้ร่วมกับ Project
+
+## Task 5.2 ศึกษา PM2.5 dust sensor
+ผลคือ PM2.5 dust sensor มีขนาดใหญ่เกินไปทำให้ไม่เหมาะสมต่อการนำมาเป็น wearable device 
+
 ## Task 7 AWS IoT Core + S3
 * ทำการเชื่อมการรับ Output ไปที่ IoT core  
 
