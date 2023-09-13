@@ -20,3 +20,12 @@
 
 ![image](https://github.com/Petchpsk/lifelog/assets/123044662/fc8f55f0-4063-4d5f-b017-d310833b6ccf)
 
+### Task 7 AWS IoT Core + S3
+* ทำการเชื่อมการรับ Output ไปที่ IoT core  
+
+![image](https://github.com/Petchpsk/lifelog/assets/123044662/817f1103-aaf3-4906-b12b-aa0a23db351a)
+
+ทำให้สามารถดูข้อมูลที่อ่านจาก Temperature module จากที่ไหนก็ได้
+
+* และนำข้อมูลที่แสดงบน IoT core ไปเก็บไว้ใน AWS S3 bucket 
+
