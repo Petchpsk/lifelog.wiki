@@ -16,3 +16,8 @@
 
 โดยปัจจุบัน มีmodele sensor สองตัวทำให้เหลือขา 1 ขาในแต่ละขาที่ใช้ทำให้สามารถต่อModule sensor ได้อีกหนึ่งตัว
 
+อันนี้เป็นOutput ที่ได้
+
+![image](https://github.com/Petchpsk/lifelog/assets/123044662/da227280-e4f3-4832-a37c-fc08c131cdb0)
+
+
