@@ -1,0 +1,1 @@
+On Study of Affordable Life Logging Device (ALL-D)
