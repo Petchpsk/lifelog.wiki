@@ -1,1 +1,1 @@
-https://cdn.discordapp.com/attachments/1014187756630573177/1169641802811326614/image.png?ex=655624d0&is=6543afd0&hm=6cec5d5039581045120fc2a5c9e065a6495e2fd3be8d136bf9d2b1cf5bb9d741&
+![image](https://github.com/Petchpsk/lifelog/assets/122765788/208a5eb8-b299-421c-8bd7-7feb315c5986)
