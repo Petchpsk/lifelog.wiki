@@ -4,6 +4,7 @@
 
 
 **ปัญหา :**มื่อไม่มีไฟเลี้ยงแล้วจ่ายไฟเลี้ยงแล้วเวลาจะถูก set เป็นเวลาที่ตั้งไว้
+
 ![image](https://github.com/Petchpsk/lifelog/assets/122765788/5798fe88-bfeb-48e1-8a09-f2476a83a144)
 
 * เพิ่ม Code ส่วน Timestamp 
