@@ -1,3 +1,14 @@
 ## Task 12.6 เพิ่ม Code ส่วน Timestamp
+* ทดสอบ Timestamp แบบ set เวลา และไม่เชื่อมอินเทอร์เน็ต
+
+ปัญหา : เมื่อไม่มีไฟเลี้ยงแล้วจ่ายไฟเลี้ยงแล้วเวลาจะถูก set เป็นเวลาที่ตั้งไว้
+![image](https://github.com/Petchpsk/lifelog/assets/122765788/5798fe88-bfeb-48e1-8a09-f2476a83a144)
+
 * เพิ่ม Code ส่วน Timestamp 
-https://cdn.discordapp.com/attachments/1076477814053818510/1172167384774217788/image.png?ex=655f54f2&is=654cdff2&hm=260e265e8c72ff11e73df2f789aa1318c73e991dc407e29d61f824b6b2f6eb1d&
+![image](https://github.com/Petchpsk/lifelog/assets/122765788/38c20cad-dfe8-4ffa-835c-e545b3817af4)
+
+* เปลี่ยนชื่อไฟล์รูปภาพเป็น Timestamp และเก็บใน S3 
+![image](https://github.com/Petchpsk/lifelog/assets/122765788/3736a647-9645-4e7b-834e-e50203fd5ac8)
+![image](https://github.com/Petchpsk/lifelog/assets/122765788/a47dcedc-7fb2-4b02-aa46-a180f8e94ce5)
+
+
